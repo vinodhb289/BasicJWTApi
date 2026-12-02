@@ -1,0 +1,6 @@
+@BasicAuthApi_HostAddress = http://localhost:5199
+
+GET {{BasicAuthApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
